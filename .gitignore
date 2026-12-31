@@ -1,0 +1,13 @@
+# local env and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# build and editor noise
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
+*.log
